@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Teather Dental Laboratory</title>
+    <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+    <nav class="navbar">
+        <a class="nav-logo" href="index.html" aria-label="Teather Dental Laboratory home">TDL</a>
+        <ul class="nav-links">
+            <li class="nav-title">Teather Dental Laboratory</li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+            <li><a href="history.html">History</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <header class="page-header">
+            <p class="eyebrow">We'd love to hear from you</p>
+            <h1>Contact Us</h1>
+            <p class="page-intro">Get in touch with the Teather Dental Laboratory team.</p>
+        </header>
+
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p>Visit us or reach out — we're happy to answer any questions about our dental lab services.</p>
+
+                <div class="contact-item">
+                    <strong>Phone</strong>
+                    <p><a href="tel:+441632960123">01632 960123 (temporary)</a></p>
+                </div>
+
+                <div class="contact-item">
+                    <strong>Visit Us</strong>
+                    <address>147 Main Road<br>Biggin Hill, Kent</address>
+                    <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=147+Main+Road%2C+Biggin+Hill%2C+Kent" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+                        Open in Google Maps
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send a Message</h2>
+                <form action="https://formspree.io/f/xljbpeor" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="How can we help?" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us about your dental needs..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Send Message</button>
+                    <p class="form-note">This message form is handled by Formspree.</p>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container footer-inner">
+            <p>147 Main Road, Biggin Hill, Kent</p>
+            <a class="footer-contact" href="tel:+441632960123">Call us: 01632 960123 <span>(temporary)</span></a>
+        </div>
+    </footer>
+</body>
+</html>
